@@ -17,7 +17,7 @@ Patent titles below are English translations. Inventor names, publication number
 [4] 周建帮, 张洋, 鲁家欢, **许晨杰**, et al. Deep-Learning-Based Slag Quantity Detection Method and System [P]. Shanghai: CN118864348A, 2024-10-29.<br>
 [5] **许晨杰**, et al. Machine-Vision-Based Method, System, and Medium for Automatic Converter Tilting and Rocking During Tapping [P]. Shanghai: CN119273620A, 2025-01-07.<br>
 [6] **许晨杰**. Deep-Learning-Based Method, System, Medium, and Equipment for Blast Furnace Slag Discharge Recognition [P]. Shanghai: CN120236224A, 2025-07-01.<br>
-[7] **许晨杰**, et al. Intelligent-Vision-Based Method and System for Automatic Casting Start in Continuous Casting [P]. Shanghai: CN120790871A, 2025.10.17.<br>
+[7] **许晨杰**, et al. Intelligent-Vision-Based Method and System for Automatic Casting Start in Continuous Casting [P]. Shanghai: [CN120790871B](https://eureka.patsnap.com/patent/CN120790871B), 2026-10-27. <span style="color:red;"><strong>(Granted)</strong></span><br>
 [8] 郑东源, 鲁家欢, **许晨杰**, et al. Monitoring and Real-Time Alert Method and System for Mobile Manipulator Operational Safety [P]. Shanghai: CN122265908A, 2026-06-23.<br>
 [9] 鲁家欢, **许晨杰**, et al. Machine-Vision-Based Method and System for Real-Time Waviness Detection in Hot-Rolled Strip [P]. Shanghai: CN122714307A, 2026-09-08.
 
