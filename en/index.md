@@ -24,7 +24,7 @@ Senior R&D Engineer · Artificial Intelligence Research Institute <span style="f
 Responsible for industrial vision algorithm development and team management, with applications in steel surface inspection, industrial safety monitoring, and process vision.
 
 - **xVue Industrial Vision Foundation Model Platform · Algorithm Lead**<br>
-  Lead algorithm development across the foundation–industry–scenario model hierarchy, including self-supervised pre-training, knowledge distillation, and continual learning. The platform was officially launched during the 2026 World Artificial Intelligence Conference (WAIC). [[News](/en/news/)]
+  Lead algorithm development across the foundation–industry–scenario model hierarchy, including self-supervised pre-training, knowledge distillation, and continual learning. The platform debuted at the World Artificial Intelligence Conference (WAIC) on July 18, 2026, and went live on November 18, 2026. [[News](/en/news/)]
 
 - **Baoliandeng Steel Industry Foundation Model · Visual Model Lead**<br>
   Responsible for visual model R&D within the Baoliandeng steel industry foundation model project. The related work received the **2025 WAIC SAIL Award (Superior AI Leader)** under the award submission title “Industrial Intelligent Manufacturing: Innovative Construction and Application of General-Purpose and Specialized Vertical Foundation Models” (工业“智造”：通专融合垂类大模型创新构建与应用). [[News](/en/news/)]

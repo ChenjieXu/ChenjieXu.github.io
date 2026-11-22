@@ -6,9 +6,11 @@ title: 新闻报道
 ---
 ## 新闻报道
 
+**2026-11-18** 宝信软件的工业 AI 视觉平台 **“智鉴工场 xVue”** 正式上线，覆盖数据工程、模型研发、验证、部署与运营环节。[[宝信软件公告](https://finance.sina.com.cn/roll/2026-11-20/doc-inizkqii0331977.shtml)]
+
 **2026-10-15** “智鉴工场 xVue”视觉AI平台亮相第二十六届中国国际工业博览会，与AI表检仪等产品及解决方案一同展示宝信软件在工业视觉领域的技术与应用。[[新闻报道](https://finance.sina.com.cn/roll/2026-10-15/doc-inivhyan4730742.shtml)]
 
-**2026-07-18** 我作为算法负责人参与研发的工业视觉大模型平台 **“智鉴工场 xVue”**，在2026世界人工智能大会（WAIC）期间的人工智能协同创新论坛上正式发布，并在中国宝武展台展出。相关成果获[人民网](https://sh.people.com.cn/n2/2026/0719/c134768-41643410.html)、[中国证券报](https://www.cs.com.cn/ssgs/01/2026/07/20/detail_2026072010025511.html)、[澎湃新闻](https://www.thepaper.cn/newsDetail_forward_33624119)、[文汇报](https://www.sohu.com/a/1052291789_120244154)、[上观新闻](https://finance.eastmoney.com/a/202607193811816640.html)等媒体报道，并获[国资小新](https://finance.sina.com.cn/wm/2026-07-21/doc-iniiphzq8138601.shtml)、[湖南省工业和信息化厅网站](https://gxt.hunan.gov.cn/xxgk_71033/gzdt/rdjj/202607/t20260720_34029945.html)介绍。
+**2026-07-18** 我作为算法负责人参与研发的工业视觉大模型平台 **“智鉴工场 xVue”**，在2026世界人工智能大会（WAIC）期间的人工智能协同创新论坛上亮相，并在中国宝武展台展出。相关成果获[人民网](https://sh.people.com.cn/n2/2026/0719/c134768-41643410.html)、[中国证券报](https://www.cs.com.cn/ssgs/01/2026/07/20/detail_2026072010025511.html)、[澎湃新闻](https://www.thepaper.cn/newsDetail_forward_33624119)、[文汇报](https://www.sohu.com/a/1052291789_120244154)、[上观新闻](https://finance.eastmoney.com/a/202607193811816640.html)等媒体报道，并获[国资小新](https://finance.sina.com.cn/wm/2026-07-21/doc-iniiphzq8138601.shtml)、[湖南省工业和信息化厅网站](https://gxt.hunan.gov.cn/xxgk_71033/gzdt/rdjj/202607/t20260720_34029945.html)介绍。
 
 **2026-01-20** 中国金属学会发布[《宝联登钢铁行业大模型建设与应用实践》](https://www.csm.org.cn/col/col6317/art/2026/art_2678c150d0734ff4a7e40a3d54e60d78.html)，介绍钢铁行业大模型的技术体系与应用成果，其中包括钢铁视觉模型的“基础—行业—场景”三级架构，以及自监督学习、知识蒸馏和轻量化部署等技术。
 
