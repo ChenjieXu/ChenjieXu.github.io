@@ -391,6 +391,7 @@ img.mfp-img{width:auto;max-width:100%;height:auto;display:block;line-height:0;-w
 .profile-links{display:flex;align-items:center;flex-wrap:wrap;gap:4px;margin-top:12px}
 .profile-links .profile-link{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;width:44px;height:44px;border-radius:9px;color:#222;text-decoration:none}
 .profile-links .profile-link svg{display:block;width:19px;height:19px;flex:none}
+.profile-links .profile-link--scholar{color:#3568bd}
 .profile-links .profile-link--linkedin{color:#0a66c2}
 .profile-links .profile-link:hover{background:#f1f4f6}
 .profile-links .profile-link:focus-visible{outline:2px solid #222;outline-offset:1px}
