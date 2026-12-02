@@ -78,3 +78,5 @@ BSc in Applied Physics <span style="float:right;font-style: oblique;">Sep 2012â€
 
 - Government-funded undergraduate exchange year in the United States
 - Top 20% of the major; Second-Class Comprehensive Scholarship (twice); First-Class Honor Student
+
+{% include profile-links.html %}
