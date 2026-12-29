@@ -42,7 +42,7 @@ Developed web crawlers and data analysis for a media monitoring system covering 
 
 ___
 
-[Project documentation](https://chenjiexu.github.io/docs/en/) · Installation guides and examples for PDF translation, computer vision and deployment tools.
+[Project documentation](https://docs.xiaolaohu.space/en/) · Installation guides and examples for PDF translation, computer vision and deployment tools.
 
 ### [BaoIAD](https://github.com/Baosight-xVue/BaoIAD)
 

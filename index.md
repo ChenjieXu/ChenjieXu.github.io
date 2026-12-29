@@ -41,7 +41,7 @@ ___
 
 ___
 
-[开源项目文档](https://chenjiexu.github.io/docs/) · 查看 PDF 翻译、计算机视觉和部署工具的安装指南与使用示例。
+[开源项目文档](https://docs.xiaolaohu.space/) · 查看 PDF 翻译、计算机视觉和部署工具的安装指南与使用示例。
 
 ### BaoIAD [![GitHub Homepage](https://img.shields.io/badge/-Homepage-black?style=flat&logo=GitHub)](https://github.com/Baosight-xVue/BaoIAD)
 
