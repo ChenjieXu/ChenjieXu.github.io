@@ -41,6 +41,8 @@ ___
 
 ___
 
+[开源项目文档](https://chenjiexu.github.io/docs/) · 查看 PDF 翻译、计算机视觉和部署工具的安装指南与使用示例。
+
 ### BaoIAD [![GitHub Homepage](https://img.shields.io/badge/-Homepage-black?style=flat&logo=GitHub)](https://github.com/Baosight-xVue/BaoIAD)
 
 独立研发的工业异常检测开源框架与评测工具箱。基于 MMEngine 构建，集成涵盖 9 类技术路线的 37 种异常检测方法，提供统一的训练、测试与基准评测流程，支持方法比较和实验复现。

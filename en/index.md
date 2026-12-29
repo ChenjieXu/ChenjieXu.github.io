@@ -42,6 +42,8 @@ Developed web crawlers and data analysis for a media monitoring system covering 
 
 ___
 
+[Project documentation](https://chenjiexu.github.io/docs/en/) · Installation guides and examples for PDF translation, computer vision and deployment tools.
+
 ### [BaoIAD](https://github.com/Baosight-xVue/BaoIAD)
 
 An independently developed industrial anomaly detection framework and benchmarking toolbox built on MMEngine. It integrates 37 methods across 9 technical families, with unified training, testing, and benchmarking workflows for method comparison and reproducible experiments.
